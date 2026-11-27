@@ -1,5 +1,5 @@
 <p>
-  <img src="./assets/editorial-banner.svg" width="100%" alt="Jardel Luiz — Computação em Nuvem. Redes, Sistemas e Programação. Aprender. Construir. Documentar.">
+  <img src="./assets/editorial-banner.svg" width="100%" alt="Jardel Luiz — Computação em Nuvem. Redes, sistemas e programação.">
 </p>
 
 <p>
@@ -14,21 +14,17 @@ Tenho interesse em oportunidades de entrada em **Cloud, Monitoramento/NOC, QA/Te
 
 ## Laboratório aberto
 
-<a href="https://github.com/jardelluizoficial/sistemas-operacionais"><img src="./assets/sistemas.svg" width="100%" alt="01 — Sistemas Operacionais: abrir repositório"></a>
+<a href="https://github.com/jardelluizoficial/sistemas-operacionais"><img src="./assets/sistemas.svg" width="100%" alt="Sistemas Operacionais: abrir repositório"></a>
 
 Windows Server e Windows 11 em máquinas virtuais. **Active Directory, contas e permissões, mapeamento de unidade via GPO e diagnóstico de DNS.**
 
-<a href="https://github.com/jardelluizoficial/redes-de-computadores"><img src="./assets/redes.svg" width="100%" alt="02 — Redes de Computadores: abrir repositório"></a>
+<a href="https://github.com/jardelluizoficial/redes-de-computadores"><img src="./assets/redes.svg" width="100%" alt="Redes de Computadores: abrir repositório"></a>
 
-Laboratórios no Cisco Packet Tracer com **redes locais, DHCP, Wi-Fi e NAT**, incluindo testes de conectividade com `ping` e `tracert`.
+Laboratórios no Cisco Packet Tracer com **DHCP, Wi-Fi e NAT**. Na [pasta da faculdade](https://github.com/jardelluizoficial/redes-de-computadores/tree/main/faculdade), documentei o roteamento IPv4 e IPv6 e a análise de tráfego ICMP e HTTP.
 
-<a href="https://github.com/jardelluizoficial/programacao"><img src="./assets/programacao.svg" width="100%" alt="03 — Programação: abrir repositório"></a>
+<a href="https://github.com/jardelluizoficial/programacao"><img src="./assets/programacao.svg" width="100%" alt="Programação: abrir repositório"></a>
 
 Estudos de **lógica de programação e linguagem C**, com exercícios para transformar conceitos em prática. Python está nos próximos passos.
-
-<a href="https://github.com/jardelluizoficial/trabalhos-praticos-faculdade"><img src="./assets/faculdade.svg" width="100%" alt="04 — Faculdade: abrir repositório"></a>
-
-Trabalhos práticos da graduação: **roteamento entre sub-redes IPv4 e IPv6, análise de tráfego ICMP e HTTP**, com topologias e evidências.
 
 ## Do problema à solução
 
