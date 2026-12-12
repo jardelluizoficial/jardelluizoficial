@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="76" viewBox="0 0 1000 76" role="img" aria-labelledby="title">
+  <title id="title">Projetos Cloud</title>
+  <rect x=".5" y=".5" width="999" height="75" rx="10" fill="#101722" stroke="#25354b"/>
+  <path d="M35 50a8 8 0 0 1-1-16 11 11 0 0 1 21 2 7 7 0 0 1-1 14Z" fill="none" stroke="#82b6fa" stroke-width="2.3"/>
+  <text x="83" y="49" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="600" fill="#f1f5fb">Projetos Cloud</text>
+  <path d="M944 47l18-18m-16 0h16v16" fill="none" stroke="#7b9dc3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

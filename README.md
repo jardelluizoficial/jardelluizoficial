@@ -16,11 +16,11 @@ Tenho interesse em oportunidades de entrada em **Cloud, Monitoramento/NOC, QA/Te
 
 <a href="https://github.com/jardelluizoficial/sistemas-operacionais"><img src="./assets/sistemas.svg" width="100%" alt="Sistemas Operacionais: abrir repositório"></a>
 
-Windows Server e Windows 11 em máquinas virtuais. **Active Directory, contas e permissões, mapeamento de unidade via GPO e diagnóstico de DNS.**
+No [Ubuntu Server](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/Linux/projeto-1-servico-web/), iniciei um serviço HTTP e conferi o processo, a porta e a resposta local. No Windows, pratiquei [Active Directory, permissões e GPO](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/Windows/active-directory/) e [diagnóstico de DNS](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/Windows/laboratorios-de-redes/diagnostico-dns/).
 
-<a href="https://github.com/jardelluizoficial/redes-de-computadores"><img src="./assets/redes.svg" width="100%" alt="Redes de Computadores: abrir repositório"></a>
+<a href="https://github.com/jardelluizoficial/projetos-cloud"><img src="./assets/cloud.svg" width="100%" alt="Projetos Cloud"></a>
 
-Laboratórios no Cisco Packet Tracer com **DHCP, Wi-Fi e NAT**. Na [pasta da faculdade](https://github.com/jardelluizoficial/redes-de-computadores/tree/main/faculdade), documentei o roteamento IPv4 e IPv6 e a análise de tráfego ICMP e HTTP.
+Primeiro projeto [em planejamento na AWS](https://github.com/jardelluizoficial/projetos-cloud/tree/main/AWS) — publicar um site em uma instância Linux no Amazon EC2 e validar o acesso HTTP.
 
 <a href="https://github.com/jardelluizoficial/programacao"><img src="./assets/programacao.svg" width="100%" alt="Programação: abrir repositório"></a>
 
@@ -28,16 +28,16 @@ Estudos de **lógica de programação e linguagem C**, com exercícios para tran
 
 ## Do problema à solução
 
-**[O servidor respondia por IP, mas não pelo nome ↗](https://github.com/jardelluizoficial/sistemas-operacionais/blob/main/diagnostico-dns/README.md)**  
+**[O servidor respondia por IP, mas não pelo nome ↗](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/Windows/laboratorios-de-redes/diagnostico-dns/)**  
 Investiguei a resolução de nomes com `nslookup` e validei a correção no Windows 11.
 
-**[Os computadores da rede não recebiam IP ↗](https://github.com/jardelluizoficial/redes-de-computadores/blob/main/criar-uma-lan/README.md)**  
-Corrigi a conexão na interface do roteador e confirmei a atribuição de IP por DHCP, a comunicação com a impressora e o acesso HTTP.
+**[A unidade de rede não aparecia no Windows ↗](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/Windows/active-directory/#incidente-unidade-de-rede)**  
+Testei o acesso direto à pasta compartilhada e conferi o mapeamento da unidade F: pela política de grupo.
 
 ## Em construção
 
 - **Computação em Nuvem** — graduação em andamento na Anhanguera.
-- **Redes e sistemas operacionais** — Cisco Networking Academy, Windows, Active Directory e diagnóstico de conectividade.
+- **Redes e sistemas operacionais** — Linux, Windows, Active Directory e diagnóstico de conectividade.
 - **Programação** — lógica e exercícios em C.
 
 ---
