@@ -1,5 +1,5 @@
 <p>
-  <img src="./assets/editorial-banner.svg" width="100%" alt="Jardel Luiz — Computação em Nuvem. Redes, sistemas e programação.">
+  <img src="./assets/editorial-banner.svg" width="100%" alt="Jardel Luiz — Computação em Nuvem. Adepto da Aprendizagem Contínua.">
 </p>
 
 <p>
@@ -8,39 +8,38 @@
   <a href="https://github.com/jardelluizoficial?tab=repositories"><strong>REPOSITÓRIOS ↗</strong></a>
 </p>
 
-Sou estudante de **Computação em Nuvem na Anhanguera**, estou em transição de carreira e busco minha primeira oportunidade em **tecnologia**. Meus estudos são direcionados à nuvem, com práticas de redes, sistemas operacionais e programação.
+Curso **Computação em Nuvem na Anhanguera** e participo do **AWS re/Start pela Escola da Nuvem**, na formação em Computação em Nuvem.
 
-Tenho interesse em oportunidades de entrada em **Cloud, Monitoramento/NOC, QA/Testes e Suporte de TI**. Aqui, documento o que estou aprendendo: configurações, problemas encontrados, testes e resultados.
+Hoje, meu foco de estudo é **AWS**. Busco minha primeira oportunidade em **Suporte Cloud, NOC, Operações em Nuvem ou DevOps**.
 
 ## Laboratório aberto
 
-<a href="https://github.com/jardelluizoficial/sistemas-operacionais"><img src="./assets/sistemas.svg" width="100%" alt="Sistemas Operacionais: abrir repositório"></a>
+<a href="https://github.com/jardelluizoficial/sistemas-operacionais"><img src="./assets/sistemas.svg" width="100%" alt="Sistemas Operacionais"></a>
 
-No [Ubuntu Server](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/Linux/projeto-1-servico-web/), iniciei um serviço HTTP e conferi o processo, a porta e a resposta local. No Windows, pratiquei [Active Directory, permissões e GPO](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/Windows/active-directory/) e [diagnóstico de DNS](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/Windows/laboratorios-de-redes/diagnostico-dns/).
+Projetos e práticas de administração e diagnóstico em Linux e Windows.
 
 <a href="https://github.com/jardelluizoficial/projetos-cloud"><img src="./assets/cloud.svg" width="100%" alt="Projetos Cloud"></a>
 
-Primeiro projeto [em planejamento na AWS](https://github.com/jardelluizoficial/projetos-cloud/tree/main/AWS) — publicar um site em uma instância Linux no Amazon EC2 e validar o acesso HTTP.
+Projetos e práticas de computação em nuvem com AWS e serviços complementares. [Site no Amazon EC2 em planejamento](https://github.com/jardelluizoficial/projetos-cloud/tree/main/AWS).
 
-<a href="https://github.com/jardelluizoficial/programacao"><img src="./assets/programacao.svg" width="100%" alt="Programação: abrir repositório"></a>
+<a href="https://github.com/jardelluizoficial/scripts-iac-linux"><img src="./assets/programacao.svg" width="100%" alt="Python e Bash Script"></a>
 
-Estudos de **lógica de programação e linguagem C**, com exercícios para transformar conceitos em prática. Python está nos próximos passos.
+Projetos e automações com scripts em Bash e Python.
 
-## Do problema à solução
+## Projetos em Destaque
 
-**[O servidor respondia por IP, mas não pelo nome ↗](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/Windows/laboratorios-de-redes/diagnostico-dns/)**  
-Investiguei a resolução de nomes com `nslookup` e validei a correção no Windows 11.
+**[Automação de usuários e permissões no Linux ↗](https://github.com/jardelluizoficial/scripts-iac-linux/blob/main/script_bash_automacao.sh)**  
+Escrevi um script Bash para criar usuários, grupos e diretórios e definir quais equipes podem acessar cada pasta.
 
-**[A unidade de rede não aparecia no Windows ↗](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/Windows/active-directory/#incidente-unidade-de-rede)**  
-Testei o acesso direto à pasta compartilhada e conferi o mapeamento da unidade F: pela política de grupo.
+**[Diagnóstico de falha de DNS no Windows ↗](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/Windows/laboratorios-de-redes/diagnostico-dns/)**  
+O servidor respondia ao `ping` por IP, mas a consulta pelo nome falhava. Usei `nslookup` para identificar o DNS incorreto e confirmei a resolução após o ajuste.
 
-## Em construção
+**[Serviço HTTP no Ubuntu Server ↗](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/Linux/projeto-1-servico-web/)**  
+Iniciei um servidor com Python, conferi com `ss` que ele escutava apenas em `127.0.0.1:8080` e validei a resposta `200 OK` com `curl`.
 
-- **Computação em Nuvem** — graduação em andamento na Anhanguera.
-- **Redes e sistemas operacionais** — Linux, Windows, Active Directory e diagnóstico de conectividade.
-- **Programação** — lógica e exercícios em C.
+**[Active Directory e políticas de grupo ↗](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/Windows/active-directory/)**  
+Simulei a perda de uma unidade de rede, confirmei o acesso direto à pasta e reapliquei a política de grupo para restaurar o mapeamento.
 
 ---
 
-**Tecnologia se aprende fazendo.**  
-<sub>Um laboratório, um problema resolvido e um aprendizado de cada vez.</sub>
+[↑ Voltar ao início](#top)

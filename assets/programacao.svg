@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="76" viewBox="0 0 1000 76" role="img" aria-labelledby="title">
-  <title id="title">Programação</title>
+  <title id="title">Python e Bash Script</title>
   <rect x=".5" y=".5" width="999" height="75" rx="10" fill="#101722" stroke="#25354b"/>
   <g transform="translate(27 23)" fill="none" stroke="#82b6fa" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"><path d="m8 6-8 9 8 9m16-18 8 9-8 9m-6-23-5 28"/></g>
-  <text x="83" y="49" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="600" fill="#f1f5fb">Programação</text>
+  <text x="83" y="49" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="600" fill="#f1f5fb">Python e Bash Script</text>
   <path d="M944 47l18-18m-16 0h16v16" fill="none" stroke="#7b9dc3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

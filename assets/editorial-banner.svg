@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="248" viewBox="0 0 1080 248" role="img" aria-labelledby="title desc">
   <title id="title">Jardel Luiz — Computação em Nuvem</title>
-  <desc id="desc">Redes, sistemas e programação. À direita, três camadas de infraestrutura desenhadas em azul.</desc>
+  <desc id="desc">Adepto da Aprendizagem Contínua. À direita, três camadas de infraestrutura desenhadas em azul.</desc>
   <rect width="1080" height="248" rx="16" fill="#0b1019"/>
   <rect x=".5" y=".5" width="1079" height="247" rx="16" fill="none" stroke="#24324a"/>
   <g font-family="Arial, Helvetica, sans-serif">
     <text x="49" y="68" fill="#8bbcff" font-size="23" font-weight="600">Computação em Nuvem</text>
     <text x="44" y="150" fill="#f6f8fc" font-size="84" font-weight="700" letter-spacing="-3">Jardel Luiz</text>
-    <text x="50" y="198" fill="#b4c3d7" font-size="23">Redes, sistemas e programação</text>
+    <text x="50" y="198" fill="#b4c3d7" font-size="23">Adepto da Aprendizagem Contínua.</text>
   </g>
   <g stroke-linejoin="round" stroke-width="2">
     <path d="m737 151 125-52 125 52-125 52z" fill="#101c2c" stroke="#294368"/>
