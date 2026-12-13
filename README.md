@@ -22,9 +22,9 @@ Projetos e práticas de administração e diagnóstico em Linux e Windows.
 
 Projetos e práticas de computação em nuvem com AWS e serviços complementares. [Site no Amazon EC2 em planejamento](https://github.com/jardelluizoficial/projetos-cloud/tree/main/AWS).
 
-<a href="https://github.com/jardelluizoficial/scripts-iac-linux"><img src="./assets/programacao.svg" width="100%" alt="Python e Bash Script"></a>
+<a href="https://github.com/jardelluizoficial/scripts-iac-linux"><img src="./assets/programacao.svg" width="100%" alt="Bash Script"></a>
 
-Projetos e automações com scripts em Bash e Python.
+Projetos e automações com scripts em Bash.
 
 ## Projetos em Destaque
 
