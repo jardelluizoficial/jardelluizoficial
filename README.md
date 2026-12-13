@@ -10,7 +10,7 @@
 
 Curso **Computação em Nuvem na Anhanguera** e participo do **AWS re/Start pela Escola da Nuvem**, na formação em Computação em Nuvem.
 
-Hoje, meu foco de estudo é **AWS**. Busco minha primeira oportunidade em **Suporte Cloud, NOC, Operações em Nuvem ou DevOps**.
+Hoje, meu foco de estudo quando se trata de cloud é a **AWS**. Busco minha primeira oportunidade em **Suporte Cloud, NOC, Operações em Nuvem ou DevOps**.
 
 ## Laboratório aberto
 
