@@ -1,4 +1,4 @@
-<img src="./assets/editorial-banner.svg?v=e4ed76ef" width="100%" alt="Jardel Luiz | Cloud &amp; DevOps">
+<img src="https://raw.githubusercontent.com/jardelluizoficial/jardelluizoficial/5f4c998a1926bcd01101e484a278ba9d651b5153/assets/editorial-banner.svg" width="100%" alt="Jardel Luiz | Cloud &amp; DevOps">
 
 Estudo **Cloud e DevOps** na prática. Nos meus laboratórios, configuro servidores Linux, testo serviços da AWS e aprendo a rodar aplicações com Docker.
 
