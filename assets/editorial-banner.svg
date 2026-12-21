@@ -1,17 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="248" viewBox="0 0 1080 248" role="img" aria-labelledby="title desc">
-  <title id="title">Jardel Luiz — Computação em Nuvem</title>
-  <desc id="desc">Adepto da Aprendizagem Contínua. À direita, três camadas de infraestrutura desenhadas em azul.</desc>
-  <rect width="1080" height="248" rx="16" fill="#0b1019"/>
-  <rect x=".5" y=".5" width="1079" height="247" rx="16" fill="none" stroke="#24324a"/>
+  <title id="title">Jardel Luiz | Cloud &amp; DevOps</title>
+  <desc id="desc">Camadas de infraestrutura à direita do nome.</desc>
+  <rect width="1080" height="248" rx="16" fill="#151321"/>
+  <rect x=".5" y=".5" width="1079" height="247" rx="16" fill="none" stroke="#323047"/>
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="49" y="68" fill="#8bbcff" font-size="23" font-weight="600">Computação em Nuvem</text>
-    <text x="44" y="150" fill="#f6f8fc" font-size="84" font-weight="700" letter-spacing="-3">Jardel Luiz</text>
-    <text x="50" y="198" fill="#b4c3d7" font-size="23">Adepto da Aprendizagem Contínua.</text>
+    <text x="45" y="125" fill="#faf9ff" font-size="92" font-weight="700" letter-spacing="-3">Jardel Luiz</text>
+    <text x="50" y="189" fill="#FFD04A" font-size="45" font-weight="600" letter-spacing="-1">Cloud &amp; DevOps</text>
   </g>
   <g stroke-linejoin="round" stroke-width="2">
     <path d="m737 151 125-52 125 52-125 52z" fill="#101c2c" stroke="#294368"/>
     <path d="m737 123 125-52 125 52-125 52z" fill="#132238" stroke="#365783"/>
     <path d="m737 95 125-52 125 52-125 52z" fill="#182b45" stroke="#567eaf"/>
-    <path d="m766 107 96 40 67-28" fill="none" stroke="#8bbcff"/>
+    <path d="m766 107 96 40 67-28" fill="none" stroke="#53e3cb"/>
   </g>
 </svg>
