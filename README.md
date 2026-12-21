@@ -1,45 +1,33 @@
-<p>
-  <img src="./assets/editorial-banner.svg" width="100%" alt="Jardel Luiz — Computação em Nuvem. Adepto da Aprendizagem Contínua.">
-</p>
+<img src="./assets/editorial-banner.svg" width="100%" alt="Jardel Luiz | Cloud &amp; DevOps">
 
-<p>
-  <a href="https://www.linkedin.com/in/jardelluizcloud/"><strong>LINKEDIN ↗</strong></a>
-  &nbsp;&nbsp; / &nbsp;&nbsp;
-  <a href="https://github.com/jardelluizoficial?tab=repositories"><strong>REPOSITÓRIOS ↗</strong></a>
-</p>
+Estudo **Cloud e DevOps** na prática. Nos meus laboratórios, configuro servidores Linux, testo serviços da AWS e aprendo a rodar aplicações com Docker.
 
-Curso **Computação em Nuvem na Anhanguera** e participo do **AWS re/Start pela Escola da Nuvem**, na formação em Computação em Nuvem.
+Gosto de provocar falhas de propósito e investigar o que aconteceu. Aqui compartilho os comandos, os diagramas e o raciocínio por trás dos testes, pensando em quem está começando.
 
-Hoje, meu foco de estudo quando se trata de cloud é a **AWS**. Busco minha primeira oportunidade em **Suporte Cloud, Monitoramento Cloud(NOC), Operações em Nuvem ou DevOps**.
+Curso Computação em Nuvem na Anhanguera e participo do AWS re/Start pela Escola da Nuvem.
 
-## Laboratório aberto
+## Deu 404. O servidor caiu?
 
-<a href="https://github.com/jardelluizoficial/sistemas-operacionais"><img src="./assets/sistemas.svg" width="100%" alt="Sistemas Operacionais"></a>
+No meu laboratório com **Amazon EC2**, tentei abrir um arquivo que eu sabia que não existia. Depois, pedi a página que publiquei no mesmo servidor, pela mesma porta.
 
-Projetos e práticas de administração e diagnóstico em Linux e Windows.
+```text
+GET /ausente.html    →    404 Not Found
+GET /index.html      →    200 OK
+```
 
-<a href="https://github.com/jardelluizoficial/projetos-cloud"><img src="./assets/cloud.svg" width="100%" alt="Projetos Cloud"></a>
+Nesse caso, **o próprio servidor me devolveu o 404**. Eu já sabia que a conexão funcionava. Bastou trocar o caminho do arquivo para receber a página, sem mexer no firewall.
 
-Projetos e práticas de computação em nuvem com AWS e serviços complementares. [Site no Amazon EC2 em planejamento](https://github.com/jardelluizoficial/projetos-cloud/tree/main/AWS).
+E quando o serviço para de verdade? [Fiz esse teste no Ubuntu](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/Linux/projeto-1-servico-web/#falha). Dessa vez, o `curl` nem conseguiu se conectar.
 
-<a href="https://github.com/jardelluizoficial/Bash-Scripts"><img src="./assets/programacao.svg" width="100%" alt="Bash Script"></a>
+[**Ver o teste na AWS**](https://github.com/jardelluizoficial/projetos-cloud/tree/main/AWS/ec2/) · [Script de inicialização em Bash](https://github.com/jardelluizoficial/projetos-cloud/blob/main/AWS/ec2/iniciar.sh) · [Automação em Python](https://github.com/jardelluizoficial/projetos-cloud/blob/main/AWS/labs.py)
 
-Projetos e automações com scripts em Bash.
+## Outros testes que documentei
 
-## Projetos em Destaque
+| Laboratório | Pergunta que guiou o teste |
+| --- | --- |
+| [Amazon S3](https://github.com/jardelluizoficial/projetos-cloud/tree/main/AWS/s3/) | Como conferir se o arquivo que recuperei do backup é idêntico ao original? |
+| [DNS no Windows](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/Windows/laboratorios-de-redes/diagnostico-dns/) | Por que o `ping` funciona com o IP, mas falha com o nome do servidor? |
+| [NAT no Packet Tracer](https://github.com/jardelluizoficial/redes-de-computadores/tree/main/nat-roteador-sem-fio/) | Qual endereço IP o servidor vê quando meu computador passa pelo roteador? |
+| [Active Directory](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/Windows/active-directory/) | Por que a unidade de rede sumiu se a pasta continua acessível? |
 
-**[Automação de usuários e permissões no Linux ↗](https://github.com/jardelluizoficial/Bash-Scripts/blob/main/script_bash_automacao.sh)**  
-Escrevi um script Bash para criar usuários, grupos e diretórios e definir quais equipes podem acessar cada pasta.
-
-**[Diagnóstico de falha de DNS no Windows ↗](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/Windows/laboratorios-de-redes/diagnostico-dns/)**  
-O servidor respondia ao `ping` por IP, mas a consulta pelo nome falhava. Usei `nslookup` para identificar o DNS incorreto e confirmei a resolução após o ajuste.
-
-**[Serviço HTTP no Ubuntu Server ↗](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/Linux/projeto-1-servico-web/)**  
-Iniciei um servidor HTTP, conferi com `ss` que ele escutava apenas em `127.0.0.1:8080` e validei a resposta `200 OK` com `curl`.
-
-**[Active Directory e políticas de grupo ↗](https://github.com/jardelluizoficial/sistemas-operacionais/tree/main/Windows/active-directory/)**  
-Simulei a perda de uma unidade de rede, confirmei o acesso direto à pasta e reapliquei a política de grupo para restaurar o mapeamento.
-
----
-
-[↑ Voltar ao início](#top)
+[**Todos os repositórios**](https://github.com/jardelluizoficial?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/jardelluizcloud/)
